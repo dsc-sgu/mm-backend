@@ -121,7 +121,7 @@ require (
 
 require (
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
-	github.com/charmbracelet/wish v1.4.7
+	github.com/charmbracelet/wish v1.4.8
 	github.com/go-git/go-git/v6 v6.0.0-beta.1
 	github.com/jmoiron/sqlx v1.4.0
 	github.com/joho/godotenv v1.5.1
